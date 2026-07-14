@@ -18,38 +18,6 @@
 
 </div>
 
-<table>
-  <tr>
-    <td width="34%" valign="top">
-      <img src="https://github.com/Rinkon2046.png" width="260" alt="Rinkon avatar" />
-      <h2>Rinkon</h2>
-      <p><b>@Rinkon2046</b></p>
-      <p>让 AI 成为你的生产力，让每一次实践沉淀为可复用的生产资料。</p>
-      <p>
-        🧭 AI 咨询顾问<br/>
-        🧩 知识库 / 工作流 / Skill / Agent<br/>
-        🌐 <a href="https://aiattlas.com/">AI造物社</a><br/>
-        💬 <a href="https://aiattlas.com/#contact">微信 / 视频号 / 公众号</a>
-      </p>
-    </td>
-    <td width="66%" valign="top">
-
-## GitHub 数据
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rinkon2046&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="Rinkon2046 GitHub 数据统计" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rinkon2046&layout=compact&theme=github_dark&hide_border=true" alt="Rinkon2046 常用语言统计" />
-</p>
-
-**最近关注：** AI Agent、知识库、工作流、Skill、组织 AI 应用与企业数字化落地。  
-**欢迎交流：** 个人 AI 工作方式、企业 AI 场景规划、POC 验证、组织赋能与落地实施。
-
-    </td>
-  </tr>
-</table>
-
----
-
 ## 关于我
 
 - 🧑‍💻 AI 咨询顾问，专注 AI 在个人生产力与企业数字化中的落地实践。
@@ -80,7 +48,6 @@
 
 - **个人：** 帮你把 AI 从“会用”变成“会做”，建立自己的知识库、工作流与 AI 助手，让 AI 融入学习、创作和工作。
 - **企业：** 帮助识别 AI 机会、规划业务场景、设计解决方案，完成 POC 验证、组织赋能与落地实施。
-- **创作者：** 把内容生产、视频拆解、图文排版、双语字幕和分发流程沉淀成可复用的 AI 工作流。
 
 ## 关键词
 
